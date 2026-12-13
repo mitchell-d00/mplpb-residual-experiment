@@ -45,3 +45,7 @@ validated and covers neither all MPLPB policies nor general natural language.
 The included `public-system` corpus is copied unmodified from Combined MPLPB's
 MIT-licensed source; its license is retained in `UPSTREAM_LICENSE.txt`. Its page
 origins and ownership are declarations, not authenticated authorship.
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
