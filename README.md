@@ -1,4 +1,21 @@
 # mplpb-residual-experiment
+
+## Start here and how this tool fits
+
+**Use this for:** Inspect a recovery and revision experiment. Reproducible comparison of retrieval and evidence-gated recovery.
+
+**Start here:** [Read setup and examples below](#readme). Example: Read the pilot summary, then follow the pinned-source reproduction instructions.
+
+**Requires:** Python 3.10+ and the exact Combined checkout named in the protocol; a fresh output directory.
+
+**Relationship to Combined MPLPB:** A separate research repository runs a declared protocol against Combined revision 257e54a51edac272eb6b2441457f38a40485ee4d. Its pilot results apply to that protocol and pin, not all current tools.
+
+[Combined MPLPB](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) · [This tool in Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb-residual-experiment/) · [Choose a tool by task](https://nabu-observation-index.games-inc-5395.chatgpt.site/tools/)
+
+Choose this entry with its own prerequisites, version and evidence. Catalog links
+do not make every feature a dependency of Combined or transfer test results
+between products.
+
 Reproducible protocol testing whether a self-describing ledger preserves enforceable revisability after recovery. Compares raw retrieval, versioned history, and ownership/status/refusal checks on retired pages, competing owners, hash mismatches, and self-application. Measures stop/refuse behavior without claiming truth.
 
 This repository includes an executed exploratory pilot and the rewritten paper.
